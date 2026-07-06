@@ -1,0 +1,1 @@
+public record UpdateUserDto(Guid Id, string FirstName, string LastName, string Email);

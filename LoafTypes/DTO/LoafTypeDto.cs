@@ -1,0 +1,1 @@
+public record LoafTypeDto(Guid id, string name, string? ingredients, string? pictureUrl);

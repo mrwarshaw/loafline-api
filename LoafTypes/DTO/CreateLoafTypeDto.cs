@@ -1,0 +1,1 @@
+public record CreateLoafTypeDto(string name, string? ingredients, string? pictureUrl);
